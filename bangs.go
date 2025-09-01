@@ -2,6 +2,11 @@ package bangs
 
 import "github.com/go-playground/validator/v10"
 
+// Generate new const library file with go generate
+//
+//go:generate echo "[INFO] Generating library file"
+//go:generate go run tools/writeconsts/main.go
+
 type Bang struct {
 	Category    Category    `json:"c" validate:"omitempty,oneof=Entertainment Multimedia News 'Online Services' Research Shopping Tech Translation"`
 	SubCategory SubCategory `json:"sc"`

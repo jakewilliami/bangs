@@ -115,7 +115,7 @@ func main() {
 
 	for _, key := range bangKeyVec {
 		bang := bangMap[key]
-		_, err = writer.WriteString(fmt.Sprintf("\"%s\": Bang{\nCategory: \"%s\",\nSubCategory: \"%s\",\nName: %s,\nBang: \"%s\",\nDomain: \"%s\",\nURL: %s,\nR: %d,\n},\n", bang.Bang, bang.Category, bang.SubCategory, strconv.Quote(bang.Name), bang.Bang, bang.Domain, strconv.Quote(bang.URL), bang.R))
+		_, err = writer.WriteString(fmt.Sprintf("\"%s\": Bang{\nCategory: \"%s\",\nSubCategory: \"%s\",\nName: %s,\nBang: \"%s\",\nDomain: \"%s\",\nURL: %s,\n},\n", bang.Bang, bang.Category, bang.SubCategory, strconv.Quote(bang.Name), bang.Bang, bang.Domain, strconv.Quote(bang.URL)))
 		checkWriterErr(err, outFile)
 	}
 
